@@ -1,0 +1,46 @@
+/* CSS RESET */
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+header {
+    background-color: cadetblue;
+    padding: 32px;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-family: sans-serif;
+    font-weight: 400;
+}
+
+#container {
+    background-color: brown;
+    border-radius: 8px;
+    padding: 32px;
+    border: 1px solid red;
+}
+
+.retangulo {
+    width: 96px;
+}
+
+.quadrado {
+    width: 64px;
+}
+
+.circulo {
+    width: 64px;
+    border-radius: 50%;
+}
+
+.item {
+    margin: 12px;
+    height: 64px;
+    padding: 12px;
+    background-color: blueviolet;
+    border: 2px solid wheat;
+}
